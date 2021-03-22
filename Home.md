@@ -19,5 +19,4 @@ Sesion iniciada
     Follow otras cuentas (búsqueda nombre o correo)
     DM (buzon) 
 
-(vanidad) notificaciones
     
